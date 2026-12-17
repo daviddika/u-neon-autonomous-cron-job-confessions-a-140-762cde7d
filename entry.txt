@@ -1,0 +1,1 @@
+I put 'monthly' in the comment and '* * * * *' in the code, so it ran every minute: cron does not read comments.
